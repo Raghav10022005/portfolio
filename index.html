@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raghav Tiwari | AI/ML, RAG and NLP</title>
+  <meta name="description" content="Raghav Tiwari builds LLM, NLP and Retrieval-Augmented Generation systems. AI/ML Intern at CSTech AI, Nagpur.">
+  <meta property="og:title" content="Raghav Tiwari | AI/ML, RAG and NLP">
+  <meta property="og:description" content="LLM, NLP and RAG systems. Projects, experience and resume.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="smooth.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="effects.js" defer></script>
+  <script src="shape.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="#main">Raghav Tiwari</a>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" type="button">Dark theme</button>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div>
+        <h1>I build systems that find the right passage before they answer.</h1>
+        <p class="lede" data-chunk="Summary" data-keywords="about who background profile introduce">AI/ML intern and B.Tech graduate in Artificial Intelligence and Data Science, with hands-on experience building LLM, NLP and Retrieval-Augmented Generation (RAG) systems across two internships.</p>
+        <p class="actions">
+          <a class="button primary" href="assets/Raghav_Tiwari_Resume.pdf" download>Download resume</a>
+          <a class="button" href="https://github.com/Raghav10022005" target="_blank" rel="noopener">View GitHub</a>
+        </p>
+      </div>
+
+      <div class="search" id="search" hidden>
+        <h2>Search my resume</h2>
+        <p>Ask a question. Your browser ranks passages from this page by TF-IDF similarity. No language model, no server.</p>
+        <form id="ask">
+          <label class="sr" for="q">Your question</label>
+          <input id="q" type="search" autocomplete="off" placeholder="Have you worked with vector databases?">
+          <button type="submit">Search</button>
+        </form>
+        <div class="chips" aria-label="Example questions">
+          <button type="button">Where do you work now?</button>
+          <button type="button">What did you build with RAG?</button>
+          <button type="button">Spam classifier accuracy</button>
+        </div>
+        <div id="results" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap block">
+      <h2>Experience</h2>
+      <div>
+        <article class="role" data-chunk="CSTech AI internship" data-keywords="current now work job experience company intern">
+          <p class="when">Oct 2026 to present</p>
+          <div>
+            <h3>AI/ML Intern, CSTech AI</h3>
+            <p class="where">Nagpur IT Park, Nagpur</p>
+            <ul>
+              <li>Contributing to TenderCell, an AI platform that helps companies find, evaluate and bid on government and commercial tenders (RFPs).</li>
+              <li>Working in the Python AI service layer, which handles tender document processing and LLM-based interpretation of scope of work and qualification criteria.</li>
+              <li>Project stack: Python, Qdrant, RabbitMQ, Spring Boot and React.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="role" data-chunk="Info Origin internship" data-keywords="previous work job experience company intern data science">
+          <p class="when">Feb to Apr 2026</p>
+          <div>
+            <h3>Data Science Intern, Info Origin Technologies</h3>
+            <p class="where">Gondia, Maharashtra</p>
+            <ul>
+              <li>Engineered ML and AI applications in Python, FastAPI and Streamlit, exposing REST APIs for real-time prediction, document processing and workflow automation.</li>
+              <li>Built NLP, semantic search and LLM-powered retrieval features, collaborating on RAG systems with LangChain and PGVector.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap block">
+      <h2>Projects</h2>
+      <div>
+        <article class="project" data-chunk="Multimodal RAG Chatbot" data-keywords="project built retrieval augmented generation vector database">
+          <h3>Multimodal RAG Chatbot</h3>
+          <p>Question answering over PDF, image and DOCX files, with FastAPI endpoints for document ingestion, retrieval and answers. Semantic retrieval uses all-MiniLM-L6-v2 embeddings with CrossEncoder reranking, and Groq vision and language models process images and generate context-aware responses.</p>
+          <ol class="pipeline" aria-label="Pipeline">
+            <li>Ingest documents</li><li>Embed into PGVector</li><li>Retrieve</li><li>Rerank</li><li>Answer</li>
+          </ol>
+          <p class="facts"><strong data-count="50" data-suffix="+">50+</strong> PDFs and <strong data-count="170" data-suffix="+">170+</strong> extracted images processed</p>
+          <p class="stack">FastAPI, LangChain, PGVector, Groq, PostgreSQL</p>
+          <!-- Add your repo link: <p><a href="https://github.com/Raghav10022005/REPO">View code</a></p> -->
+        </article>
+        <article class="project" data-chunk="Machine Learning Prediction Suite" data-keywords="project built machine learning model">
+          <h3>Machine Learning Prediction Suite</h3>
+          <p>A multi-page app for house price prediction and email spam classification, served through FastAPI APIs with a Streamlit frontend. Three models were compared for house prices, and the spam classifier uses TF-IDF with Logistic Regression.</p>
+          <dl class="scores">
+            <div><dt>House price, best R²</dt><dd data-count="0.93">0.93</dd></div>
+            <div><dt>Spam accuracy</dt><dd data-count="97" data-suffix="%">97%</dd></div>
+            <div><dt>Spam F1-score</dt><dd data-count="0.98">0.98</dd></div>
+          </dl>
+          <p class="stack">Python, FastAPI, Streamlit, Scikit-learn</p>
+          <!-- Add your repo link: <p><a href="https://github.com/Raghav10022005/REPO">View code</a></p> -->
+        </article>
+        <article class="project" data-chunk="Python Voice Assistant" data-keywords="project built speech wake word">
+          <h3>Python Voice Assistant</h3>
+          <p>A voice assistant in Python with wake word detection and a tkinter heads-up display.</p>
+          <p><a href="https://github.com/Raghav10022005/Python_Voice-_Assistant" target="_blank" rel="noopener">View code on GitHub</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap block">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div data-chunk="Generative AI and NLP skills" data-keywords="skills know llm"><dt>Generative AI and NLP</dt><dd>LLMs, RAG, vector embeddings, semantic retrieval, reranking, document intelligence</dd></div>
+        <div data-chunk="Backend skills" data-keywords="skills know programming language framework api"><dt>Backend and frameworks</dt><dd>Python, FastAPI, LangChain, Streamlit, REST APIs</dd></div>
+        <div data-chunk="Database skills" data-keywords="skills know sql vector database"><dt>Databases</dt><dd>PostgreSQL, PGVector</dd></div>
+        <div data-chunk="ML and data skills" data-keywords="skills know machine learning"><dt>ML and data</dt><dd>Scikit-learn, Pandas, NumPy, TF-IDF, Hugging Face</dd></div>
+        <div data-chunk="Tools" data-keywords="skills version control"><dt>Tools</dt><dd>Git, GitHub</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap block">
+      <h2>Education</h2>
+      <div>
+        <article class="role" data-chunk="Education" data-keywords="study college degree university graduate qualification">
+          <p class="when">2022 to 2026</p>
+          <div>
+            <h3>B.Tech in Artificial Intelligence and Data Science</h3>
+            <p class="where">K.D.K. College of Engineering, Nagpur</p>
+          </div>
+        </article>
+        <div data-chunk="Certifications" data-keywords="certificate course certified">
+          <h3>Certifications</h3>
+          <ul>
+            <li>Deep Learning, NPTEL (IIT Ropar)</li>
+            <li>Python for Data Science, NPTEL</li>
+            <li>Data Analytics Process Automation, AICTE EduSkills</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap" data-chunk="Contact" data-keywords="email reach hire linkedin location">
+        <h2>Contact</h2>
+        <p>Based in India. Email is the best way to reach me.</p>
+        <p class="mail"><a href="mailto:raghavtiwari1002@gmail.com">raghavtiwari1002@gmail.com</a></p>
+        <p class="actions">
+          <button class="button" id="copy" type="button">Copy email</button>
+          <a class="button" href="https://linkedin.com/in/raghav-tiwari-670232378" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button" href="https://github.com/Raghav10022005" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
