@@ -15,6 +15,8 @@
   <script src="script.js" defer></script>
   <script src="effects.js" defer></script>
   <script src="shape.js" defer></script>
+  <script src="playground.js" defer></script>
+  <script src="skills.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -97,6 +99,28 @@
           </ol>
           <p class="facts"><strong data-count="50" data-suffix="+">50+</strong> PDFs and <strong data-count="170" data-suffix="+">170+</strong> extracted images processed</p>
           <p class="stack">FastAPI, LangChain, PGVector, Groq, PostgreSQL</p>
+          <details class="story">
+            <summary>Read the project story</summary>
+            <dl>
+              <dt>Goal</dt><dd>Let someone ask questions about PDF, image and DOCX files.</dd>
+              <dt>Approach</dt><dd>FastAPI endpoints ingest documents. Text is embedded with all-MiniLM-L6-v2 and stored in PGVector, and Groq vision models process the extracted images.</dd>
+              <dt>Getting better matches</dt><dd>Semantic retrieval finds candidate passages, then a CrossEncoder reranks them before a Groq language model writes the answer.</dd>
+              <dt>Scale</dt><dd>50+ PDFs and 170+ extracted images.</dd>
+            </dl>
+          </details>
+          <details class="story playground" id="playground">
+            <summary>Try the pipeline</summary>
+            <p>A simplified demo on six sample passages, running in your browser. It uses word matching in place of embeddings and a CrossEncoder.</p>
+            <div class="questions">
+              <button type="button" aria-pressed="false">How are passages retrieved and reranked?</button>
+              <button type="button" aria-pressed="false">What handles images in documents?</button>
+              <button type="button" aria-pressed="false">How does question answering work for PDF files and documents?</button>
+            </div>
+            <ol class="stages"><li>1. Retrieve</li><li>2. Rerank</li><li>3. Answer</li></ol>
+            <p class="status" role="status">Pick a question to run the pipeline.</p>
+            <ul class="passages"></ul>
+            <p class="answer" aria-live="polite"></p>
+          </details>
           <!-- RAG CHATBOT: replace the href below with this project's repository URL -->
           <p class="actions"><a class="button" href="https://github.com/Raghav10022005?tab=repositories" target="_blank" rel="noopener">View code on GitHub</a></p>
         </article>
@@ -109,6 +133,15 @@
             <div><dt>Spam F1-score</dt><dd data-count="0.98">0.98</dd></div>
           </dl>
           <p class="stack">Python, FastAPI, Streamlit, Scikit-learn</p>
+          <details class="story">
+            <summary>Read the project story</summary>
+            <dl>
+              <dt>Goal</dt><dd>Predict house prices and detect spam email in one app.</dd>
+              <dt>Approach</dt><dd>A multi-page Streamlit frontend calls FastAPI APIs that serve Scikit-learn models.</dd>
+              <dt>Models</dt><dd>Three models were compared for house prices. Spam detection uses TF-IDF features with Logistic Regression.</dd>
+              <dt>Results</dt><dd>Best R² of 0.93 for house prices; 97% accuracy and 0.98 F1-score for spam.</dd>
+            </dl>
+          </details>
           <!-- ML PREDICTION SUITE: replace the href below with this project's repository URL -->
           <p class="actions"><a class="button" href="https://github.com/Raghav10022005?tab=repositories" target="_blank" rel="noopener">View code on GitHub</a></p>
         </article>

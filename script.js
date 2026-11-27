@@ -40,13 +40,16 @@ const INTENTS = [
 ];
 
 const chunks = [...document.querySelectorAll("[data-chunk]")].map(el => {
-  const parts = el.matches("p") ? [el] : [...el.querySelectorAll("h3, p, li, dt, dd")];
+  // Leave the expandable stories and the demo out of the search text
+  const copy = el.cloneNode(true);
+  copy.querySelectorAll("details").forEach(n => n.remove());
+  const parts = el.matches("p") ? [copy] : [...copy.querySelectorAll("h3, p, li, dt, dd")];
   const text = parts
     .filter(n => !n.closest(".pipeline") && !n.querySelector("a[href*='github.com']"))
     .map(n => n.textContent.trim().replace(/\.$/, ""))
     .join(". ") + ".";
   const title = el.dataset.chunk;
-  return { el, title, text, terms: tokens(`${title} ${text} ${el.textContent} ${el.dataset.keywords || ""}`) };
+  return { el, title, text, terms: tokens(`${title} ${text} ${copy.textContent} ${el.dataset.keywords || ""}`) };
 });
 
 const df = {};
